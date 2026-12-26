@@ -89,6 +89,6 @@ footer span{margin-right:auto;font-weight:700}
   .work,.study,.trio{grid-template-columns:minmax(0,1fr)}
   nav{gap:0 20px}
 }
-@media(max-width:480px){nav{gap:0 9px;font-size:15px}}
+@media(max-width:480px){nav{gap:0 8px;font-size:14px}}
 @media(max-width:420px){.study dl>div{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
