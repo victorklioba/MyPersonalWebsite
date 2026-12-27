@@ -15,10 +15,14 @@ python3 -m http.server 8000
 
 Відкрий http://localhost:8000.
 
-## Публікація на viktor.klioba.com
+## Публікація
 
-Підійде будь-який хостинг статичних файлів: завантаж вміст репозиторію в корінь сайту. Адреса `https://viktor.klioba.com/` вже вказана в метатегах обох сторінок; якщо домен зміниться, заміни її там.
+Зараз сайт розміщено на GitHub Pages: https://victorklioba.github.io/MyPersonalWebsite/. Кожна зміна в гілці `main` публікується автоматично (Settings, Pages: гілка `main`, папка `/ (root)`).
 
-Для GitHub Pages: Settings, Pages, гілка `main`, папка `/ (root)`, потім Custom domain `viktor.klioba.com` і CNAME-запис `viktor` на `victorklioba.github.io` у DNS домену. На безкоштовному плані GitHub Pages працює лише з публічним репозиторієм.
+Перехід на viktor.klioba.com:
+
+1. Додай у DNS домену CNAME-запис `viktor` зі значенням `victorklioba.github.io`.
+2. У Settings, Pages впиши Custom domain `viktor.klioba.com` і увімкни Enforce HTTPS.
+3. Заміни `https://victorklioba.github.io/MyPersonalWebsite/` на `https://viktor.klioba.com/` у метатегах `index.html` і `en/index.html`.
 
 Шрифти Sofia Sans і Sofia Sans Extra Condensed: ліцензія SIL OFL, `assets/fonts/LICENSE.txt`.
