@@ -18,7 +18,7 @@ ul{list-style:none}
 h1,h2{font-family:var(--display);font-weight:850;line-height:.92;letter-spacing:-.01em;text-wrap:balance}
 h2{font-size:clamp(44px,6.4vw,84px)}
 .work h2{font-size:clamp(44px,5.6vw,76px)}
-h2 span{white-space:nowrap}
+h2 span,.nowrap{white-space:nowrap}
 h3{font-size:22px;line-height:1.2;font-weight:750}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:.08em}
 a:hover{text-decoration-thickness:.16em}
